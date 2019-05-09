@@ -17,4 +17,13 @@ A better color picker.
 * [NEW] Sliders for RGB, HSV
 * [NEW] Mouse wheel support for text box inputs and sliders
 
+The color picker is there to customize the colors in the palette.
+
 ![](https://github.com/hereafter/color-inspector-and-palettes/blob/master/screenshots/colorpicker.png)
+
+Notice now, there are sliders next to R, G, B values.
+You may use touch controls to fine-tuning the values.
+
+Or you may hover the mouse onto one of the component, for example R, and use mouse wheels to increase/decrease the value with ease.
+
+![](https://github.com/hereafter/color-inspector-and-palettes/blob/master/screenshots/wheel.gif)
