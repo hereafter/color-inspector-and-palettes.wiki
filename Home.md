@@ -1,5 +1,5 @@
 
-[**# Color Inspector & Palettes**](www.microsoft.com/store/apps/9n3fm6v2stmn?cid=storebadge&ocid=badge)
+#[**Color Inspector & Palettes**](www.microsoft.com/store/apps/9n3fm6v2stmn?cid=storebadge&ocid=badge)
 
 
 <a href='www.microsoft.com/store/apps/9n3fm6v2stmn?cid=storebadge&ocid=badge'>
