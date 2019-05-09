@@ -1,5 +1,5 @@
 
-#**Color Inspector & Palettes**
+# **Color Inspector & Palettes**
 
 ### Inspect color of any pixel on your computer screens and manage your favorite color palettes.
 
