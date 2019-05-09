@@ -1,5 +1,5 @@
 
-[**Color Inspector & Palettes**](www.microsoft.com/store/apps/9n3fm6v2stmn?cid=storebadge&ocid=badge)
+#**Color Inspector & Palettes**
 
 ### Inspect color of any pixel on your computer screens and manage your favorite color palettes.
 
