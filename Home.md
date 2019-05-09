@@ -17,3 +17,4 @@ A better color picker.
 * [NEW] Sliders for RGB, HSV
 * [NEW] Mouse wheel support for text box inputs and sliders
 
+![](https://github.com/hereafter/color-inspector-and-palettes/blob/master/screenshots/colorpicker.png)
