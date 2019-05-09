@@ -1,6 +1,5 @@
 <img src="https://store-images.s-microsoft.com/image/apps.45563.13933506505170997.eb069571-0123-4677-9b4c-34690cb71a06.c7f05c8e-c853-4cbd-a355-0790cd1c65c5?mode=scale&q=90&h=270&w=270&background=%230078D7" width='50' height='50'>
-
-[Color Inspector & Palettes](www.microsoft.com/store/apps/9n3fm6v2stmn?cid=storebadge&ocid=badge)
+[**Color Inspector & Palettes**](www.microsoft.com/store/apps/9n3fm6v2stmn?cid=storebadge&ocid=badge)
 
 
 
