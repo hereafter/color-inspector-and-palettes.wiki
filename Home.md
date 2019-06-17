@@ -10,6 +10,15 @@ Inspect color of any pixel on your computer screens and manage your favorite col
 <img src="https://assets.windowsphone.com/85864462-9c82-451e-9355-a3d5f874397a/English_get-it-from-MS_InvariantCulture_Default.png" width="284" height="104">
 </a>
 
+## Version 1.6
+
+A tool made more accessible.
+
+* [NEW] Colors picked including WIN+C is always put into current palette.
+* [NEW] Paste command will paste colors from clipboard to the palette.
+* [NEW] Color picker can be invoked from color-inspector: protocol.
+* [NEW] colorinspector.exe accessible from terminals for scripting automations.
+
 ## Version 1.5
 
 A better color picker.
