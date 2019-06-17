@@ -13,8 +13,12 @@ Inspect color of any pixel on your computer screens and manage your favorite col
 ## Version 1.6
 
 A tool made more accessible.
+06/18/2019
 
 * [NEW] Colors picked including WIN+C is always put into current palette.
+
+
+
 * [NEW] Paste command will paste colors from clipboard to the palette.
 * [NEW] Color picker can be invoked from color-inspector: protocol.
 * [NEW] colorinspector.exe accessible from terminals for scripting automations.
