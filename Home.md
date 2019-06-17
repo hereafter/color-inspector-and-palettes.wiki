@@ -16,12 +16,25 @@ A tool made more accessible.
 06/18/2019
 
 * [NEW] Colors picked including WIN+C is always put into current palette.
-
-
-
 * [NEW] Paste command will paste colors from clipboard to the palette.
 * [NEW] Color picker can be invoked from color-inspector: protocol.
 * [NEW] colorinspector.exe accessible from terminals for scripting automations.
+
+Here is a demo, showing how to add a color to the current palette.
+
+![](https://github.com/hereafter/color-inspector-and-palettes/blob/master/screenshots/add-to-palettes.gif)
+
+In this build, the app is now a service, can be accessed from other applications via defined protocol.
+
+For example: invoke color inspector from CLI
+
+![](https://github.com/hereafter/color-inspector-and-palettes/blob/master/screenshots/cli.gif)
+
+It is also possible to automate workflow from other applications
+for example: VS-code 
+
+![](https://github.com/hereafter/color-inspector-and-palettes/blob/master/screenshots/vscode.gif)
+
 
 ## Version 1.5
 
